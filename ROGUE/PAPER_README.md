@@ -1,4 +1,4 @@
-Technical paper: [PDF](ROGUE.pdf) · [LaTeX](ROGUE.tex) · [Markdown](ROGUE.md) · [Source bundle](ROGUE-Source.zip)
+Technical paper: [PDF](ROGUE.pdf) · [LaTeX](ROGUE.tex) · [Markdown](ROGUE.md) · [Source bundle](Source.zip)
 
 # ROGUE: Resilient Output Generation Using Ensembles
 
