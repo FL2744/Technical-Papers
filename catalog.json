@@ -163,8 +163,8 @@
     "pdf": "ROGUE.pdf",
     "tex": "ROGUE.tex",
     "title": "ROGUE: Resilient Output Generation Using Ensembles",
-    "commit": "dfc26e8705b9eb3f82c188b3fb1b767a6ad1171c",
-    "sha256": "a2d850e96e24e4c3dc3794119a9bc0a0c06bf64eff155a5a53cfaabdb4faa4fd",
+    "commit": "45a4f16fadc9867be4fe7146e9bca68da7820a05",
+    "sha256": "b806bd04ab15f9279ac88a9936c1d3d7241f236ef8aa7e3881a41f633249cef1",
     "root_pdf": "ROGUE.pdf"
   }
 ]
