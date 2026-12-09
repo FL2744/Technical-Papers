@@ -1,15 +1,14 @@
-<div align="left">
+# ARC Explorer technical report
 
-# ARC Explorer
+**Technical paper:** [PDF](ARC-Explorer.pdf) · [LaTeX](ARC-Explorer.tex) · [Markdown](TECHNICAL_PAPER.md) · [References](references.bib) · [Source bundle](Source.zip)
 
-Technical paper: [PDF](ARC-Explorer.pdf) · [LaTeX](ARC-Explorer.tex) · [Markdown](TECHNICAL_PAPER.md) · [Source bundle](Source.zip)
+William Taggart — Modern and Classical Languages and Literatures, Virginia Tech; wtaggart@vt.edu.  
+Alejandro Grenier — Virginia Tech; alejandrog@vt.edu.
 
-ARC Explorer: A Native macOS Workspace for Remote High-Performance Computing
+Build the PDF from this directory:
 
-William Taggart, Modern and Classical Languages and Literatures, Virginia Tech.
+```sh
+tectonic -X compile ARC-Explorer.tex
+```
 
-Original project: [GitHub](https://github.com/FL2744/ARC-Explorer).
-
-Build with `tectonic ARC-Explorer.tex`, or use a LaTeX installation with the `acmart` class and BibTeX. Figure assets and bibliography files are included.
-
-</div>
+The LaTeX and Markdown versions are maintained together. The source bundle includes the bibliography and figure files needed to build the PDF.
