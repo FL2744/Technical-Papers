@@ -34,8 +34,8 @@
     "pdf": "ARC-Explorer.pdf",
     "tex": "ARC-Explorer.tex",
     "title": "ARC Explorer: A Native macOS Workspace for Remote High-Performance Computing",
-    "commit": "48fe446f8d5f9f668a96381b19b3dc3b1f58315e",
-    "sha256": "8a7cf59b0176482aa309a770fe3a79bab60598c8dd496b7fe1a8f4f6d331ef13",
+    "commit": "a89eeb72159e01308cb2905d1e7dc49100c15e10",
+    "sha256": "1a485356cbab9e3fc8d789f6e2232cbffe306cde0e6c609161ff11bb4a6c8f8b",
     "root_pdf": "ARC-Explorer.pdf"
   },
   {
